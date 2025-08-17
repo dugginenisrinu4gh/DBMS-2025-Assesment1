@@ -1,0 +1,6 @@
+{
+  "questions": {
+    "What is SQL?": "SQL, or Structured Query Language, is a standardized programming language specifically designed for managing and querying data within relational database management systems (RDBMS).",
+    "What is a Database?": "A DBMS, or Database Management System, is software that allows users to create, manage, and interact with databases. It acts as an intermediary between users (and applications) and the database itself, providing tools for storing, retrieving, and managing data efficiently and securely" 
+  }
+}
